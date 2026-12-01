@@ -43,3 +43,8 @@ next-env.d.ts
 # cache & dynamic uploads
 .gemini/
 /public/uploads/
+
+# database & media backups
+backup_*.sql
+backup_*.zip
+
